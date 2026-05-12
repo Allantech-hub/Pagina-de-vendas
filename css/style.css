@@ -1,0 +1,167 @@
+/* ═══════════════════════════════════════════════════════
+   ELITE WATCH X — style.css
+   Design System: Midnight Tech / Glassmorphism
+   Ref: DESIGN.md
+═══════════════════════════════════════════════════════ */
+
+/* ── Custom Properties ──────────────────────────────── */
+:root {
+  --primary:            #dbfcff;
+  --primary-container:  #00f0ff;
+  --primary-fixed:      #7df4ff;
+  --primary-fixed-dim:  #00dbe9;
+  --on-primary-fixed:   #002022;
+
+  --secondary-fixed:    #79ff5b;
+
+  --background:         #051424;
+  --surface-container-lowest: #010f1f;
+  --surface-container-low:    #0d1c2d;
+  --surface-container:        #122131;
+  --surface-container-high:   #1c2b3c;
+  --surface-container-highest:#273647;
+
+  --on-surface:         #d4e4fa;
+  --on-surface-variant: #b9cacb;
+  --outline-variant:    #3b494b;
+
+  --glow-cyan: 0px 4px 20px rgba(0, 240, 255, 0.15);
+}
+
+/* ── Reset & Base ────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Glass Card ─────────────────────────────────────── */
+.glass-card {
+  background: rgba(18, 33, 49, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(59, 73, 75, 0.3);
+}
+
+/* ── Glow Hover Effect ──────────────────────────────── */
+.glow-hover:hover {
+  box-shadow: var(--glow-cyan);
+}
+
+/* ── Gradient Text ──────────────────────────────────── */
+.text-gradient-cyan {
+  background: linear-gradient(135deg, #7df4ff, #00dbe9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Primary Button ─────────────────────────────────── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--primary-container);
+  color: var(--on-primary-fixed);
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+  box-shadow: var(--glow-cyan);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: scale(0.97);
+}
+
+/* ── Nav Links ──────────────────────────────────────── */
+.nav-link {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--on-surface-variant);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--primary);
+}
+
+/* ── Footer Links ───────────────────────────────────── */
+.footer-link {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.1em;
+  font-weight: 500;
+  color: var(--on-surface-variant);
+  text-decoration: none;
+  opacity: 0.8;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #d7ffc5; /* secondary */
+  opacity: 1;
+}
+
+/* ── Health Feature Item ─────────────────────────────── */
+.health-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+/* ══════════════════════════════════════════════════════
+   SCROLL ANIMATIONS — Fade Up
+   Controlled via js/animations.js (IntersectionObserver)
+══════════════════════════════════════════════════════ */
+.fade-up {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fade-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger delay for sibling groups */
+.fade-up:nth-child(2) { transition-delay: 0.08s; }
+.fade-up:nth-child(3) { transition-delay: 0.16s; }
+.fade-up:nth-child(4) { transition-delay: 0.24s; }
+
+/* ── Reduced Motion Respect ──────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .fade-up {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ── Responsive Adjustments ─────────────────────────── */
+@media (max-width: 768px) {
+  /* Extra bottom padding so sticky CTA doesn't overlap content */
+  main {
+    padding-bottom: 88px;
+  }
+}

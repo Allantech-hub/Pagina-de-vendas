@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Elite Watch X — O assistente pessoal de bem-estar que une tecnologia original, estilo e produtividade no seu pulso. Compre com 35% OFF." />
+    <meta name="theme-color" content="#051424" />
+    <title>Elite Watch X | Conexão Total. Saúde Absoluta.</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind Design Tokens -->
+    <script src="js/tailwind.config.js"></script>
+
+    <!-- Page Styles -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+
+    <!-- ═══════════════════════════════════════════
+         HEADER / NAV
+    ═══════════════════════════════════════════ -->
+    <header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant/20 shadow-sm">
+      <nav
+        class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto"
+        aria-label="Navegação principal"
+      >
+        <a href="#" class="font-display-lg-mobile text-display-lg-mobile font-black text-primary tracking-tighter" aria-label="Elite Watch X — Início">
+          ELITE WATCH X
+        </a>
+
+        <ul class="hidden md:flex gap-8 list-none" role="list">
+          <li><a class="nav-link" href="#beneficios">Benefícios</a></li>
+          <li><a class="nav-link" href="#saude">Saúde</a></li>
+          <li><a class="nav-link" href="#tecnologia">Tecnologia</a></li>
+          <li><a class="nav-link" href="#garantia">Garantia</a></li>
+        </ul>
+
+        <a
+          id="cta-nav"
+          href="#cta"
+          class="btn-primary px-6 py-2 font-headline-md text-[14px] rounded-full hover:scale-105 active:scale-95 transition-all"
+        >
+          COMPRE AGORA
+        </a>
+      </nav>
+    </header>
+
+    <main class="pt-20">
+
+      <!-- ═══════════════════════════════════════════
+           HERO SECTION
+      ═══════════════════════════════════════════ -->
+      <section id="hero" class="relative min-h-[90vh] flex items-center overflow-hidden" aria-labelledby="hero-headline">
+
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0" aria-hidden="true">
+          <img
+            alt=""
+            class="w-full h-full object-cover opacity-50"
+            src="Imagens/img1.png"
+            loading="eager"
+            fetchpriority="high"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/20"></div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-12 items-center">
+          <div class="space-y-8 fade-up">
+            <span class="font-label-caps text-label-caps text-primary-container bg-primary-container/10 px-4 py-1 rounded-full border border-primary-container/20">
+              EDIÇÃO LIMITADA 2024
+            </span>
+
+            <h1 id="hero-headline" class="font-display-lg text-display-lg text-white leading-tight">
+              CONEXÃO TOTAL.<br />
+              <span class="text-gradient-cyan">SAÚDE ABSOLUTA.</span>
+            </h1>
+
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+              O assistente pessoal de bem-estar que une tecnologia original, estilo e produtividade no seu pulso.
+            </p>
+
+            <div class="flex flex-col gap-4">
+              <div class="flex items-baseline gap-4">
+                <span class="font-body-md text-body-md text-on-surface-variant line-through">De R$ 289,00</span>
+                <span class="font-display-lg-mobile text-display-lg-mobile text-primary font-bold">R$ 187,00</span>
+              </div>
+              <a
+                id="cta-hero"
+                href="#cta"
+                class="btn-primary py-4 px-10 rounded-xl font-headline-md text-lg glow-hover transition-all w-fit uppercase tracking-wider"
+              >
+                COMPRE AGORA
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           CONECTIVIDADE / TECNOLOGIA
+      ═══════════════════════════════════════════ -->
+      <section id="tecnologia" class="py-24 bg-surface-container-lowest" aria-labelledby="tech-headline">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+
+          <div class="text-center mb-16 space-y-4 fade-up">
+            <h2 id="tech-headline" class="font-display-lg-mobile text-display-lg-mobile text-white">
+              Nunca perca o que importa
+            </h2>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+              Sincronização instantânea com seu smartphone para manter você no controle total, sem tirar o celular do bolso.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-gutter">
+
+            <!-- Card: Notificações -->
+            <article class="glass-card rounded-2xl p-8 flex flex-col gap-6 items-center glow-hover transition-all fade-up">
+              <img
+                alt="Smartwatch exibindo notificações de WhatsApp, Instagram e e-mails na tela HD"
+                class="w-full h-80 object-contain rounded-xl"
+                src="Imagens/img2.png"
+                loading="lazy"
+              />
+              <div class="text-center">
+                <h3 class="font-headline-md text-headline-md text-primary mb-2">Notificações Inteligentes</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  WhatsApp, Instagram, e-mails e alertas de apps em tempo real com leitura completa na tela HD.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card: Chamadas & Voz AI -->
+            <article class="glass-card rounded-2xl p-8 flex flex-col gap-6 items-center glow-hover transition-all fade-up">
+              <img
+                alt="Smartwatch sendo usado para atender ligação via Bluetooth com microfone integrado"
+                class="w-full h-80 object-contain rounded-xl"
+                src="Imagens/img3.jpg"
+                loading="lazy"
+              />
+              <div class="text-center">
+                <h3 class="font-headline-md text-headline-md text-primary mb-2">Chamadas &amp; Voz AI</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                  Atenda ligações e comande seu assistente virtual diretamente pelo microfone integrado de alta sensibilidade.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SAÚDE / HEALTH MANAGEMENT
+      ═══════════════════════════════════════════ -->
+      <section id="saude" class="py-24 relative overflow-hidden" aria-labelledby="health-headline">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+          <div class="flex flex-col lg:flex-row items-center gap-16">
+
+            <!-- Text Column -->
+            <div class="lg:w-1/2 space-y-8 fade-up">
+              <h2 id="health-headline" class="font-display-lg-mobile text-display-lg-mobile text-white leading-tight">
+                Personal Wellness Assistant
+              </h2>
+              <p class="font-body-lg text-body-lg text-on-surface-variant">
+                Monitore cada batimento cardíaco e cada ciclo de sono. A tecnologia de sensores avançados do Elite Watch X fornece dados precisos para uma vida mais equilibrada.
+              </p>
+
+              <div class="grid grid-cols-2 gap-6">
+                <div class="health-feature fade-up">
+                  <span class="material-symbols-outlined text-primary text-3xl" aria-hidden="true">favorite</span>
+                  <div>
+                    <h4 class="font-headline-md text-[18px] text-white">Frequência Cardíaca</h4>
+                    <p class="font-body-md text-sm text-on-surface-variant">Monitoramento 24h.</p>
+                  </div>
+                </div>
+
+                <div class="health-feature fade-up">
+                  <span class="material-symbols-outlined text-primary text-3xl" aria-hidden="true">bedtime</span>
+                  <div>
+                    <h4 class="font-headline-md text-[18px] text-white">Análise de Sono</h4>
+                    <p class="font-body-md text-sm text-on-surface-variant">Ciclos profundo e leve.</p>
+                  </div>
+                </div>
+
+                <div class="health-feature fade-up">
+                  <span class="material-symbols-outlined text-primary text-3xl" aria-hidden="true">water_drop</span>
+                  <div>
+                    <h4 class="font-headline-md text-[18px] text-white">Hidratação</h4>
+                    <p class="font-body-md text-sm text-on-surface-variant">Lembretes inteligentes.</p>
+                  </div>
+                </div>
+
+                <div class="health-feature fade-up">
+                  <span class="material-symbols-outlined text-primary text-3xl" aria-hidden="true">bolt</span>
+                  <div>
+                    <h4 class="font-headline-md text-[18px] text-white">Oxigenação</h4>
+                    <p class="font-body-md text-sm text-on-surface-variant">Níveis de SpO2.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Image Column -->
+            <div class="lg:w-1/2 relative fade-up">
+              <div class="absolute -inset-4 bg-primary-container/10 blur-3xl rounded-full" aria-hidden="true"></div>
+              <img
+                alt="Sensor óptico do Elite Watch X medindo frequência cardíaca e oxigenação no pulso"
+                class="relative z-10 w-full max-w-md mx-auto"
+                src="Imagens/img4.jpg"
+                loading="lazy"
+              />
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           BENEFÍCIOS / BENTO GRID
+      ═══════════════════════════════════════════ -->
+      <section id="beneficios" class="py-24 bg-surface-container-low" aria-labelledby="benefits-headline">
+        <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+
+            <!-- Coluna 1 -->
+            <div class="md:col-span-1 space-y-gutter">
+              <article class="glass-card rounded-2xl p-8 h-[300px] flex flex-col justify-end glow-hover transition-all fade-up">
+                <span class="material-symbols-outlined text-secondary-fixed text-4xl mb-4" aria-hidden="true">fitness_center</span>
+                <h3 class="font-headline-md text-headline-md text-white mb-2">+100 Modos Esportivos</h3>
+                <p class="font-body-md text-on-surface-variant">Do Yoga ao Crossfit, acompanhamento completo de métricas.</p>
+              </article>
+
+              <div class="bg-primary-container/5 border border-primary-container/20 rounded-2xl p-8 h-[200px] flex items-center justify-center text-center fade-up">
+                <div>
+                  <p class="font-label-caps text-label-caps text-primary mb-2">INTERFACE</p>
+                  <p class="font-headline-md text-white">100% EM PORTUGUÊS</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Coluna 2 — Imagem com overlay -->
+            <article class="md:col-span-1 glass-card rounded-2xl overflow-hidden group relative fade-up">
+              <img
+                alt="Atleta correndo com Elite Watch X no pulso, acompanhando métricas de performance"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                src="Imagens/img5.jpg"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-background to-transparent flex flex-col justify-end p-8" aria-hidden="true">
+                <h3 class="font-headline-md text-display-lg-mobile text-white">Alta Performance</h3>
+                <p class="font-body-md text-primary">Acompanhe Calorias, Distância e Passos.</p>
+              </div>
+            </article>
+
+            <!-- Coluna 3 -->
+            <div class="md:col-span-1 space-y-gutter">
+              <article class="glass-card rounded-2xl p-8 h-[200px] flex items-center gap-6 glow-hover transition-all fade-up">
+                <span class="material-symbols-outlined text-primary text-4xl" aria-hidden="true">language</span>
+                <div>
+                  <h4 class="font-headline-md text-white">Global Support</h4>
+                  <p class="font-body-md text-on-surface-variant">Multi-idiomas nativos.</p>
+                </div>
+              </article>
+
+              <article class="glass-card rounded-2xl p-8 h-[300px] flex flex-col justify-end glow-hover transition-all fade-up">
+                <span class="material-symbols-outlined text-primary text-4xl mb-4" aria-hidden="true">verified</span>
+                <h3 class="font-headline-md text-headline-md text-white mb-2">Original &amp; Autêntico</h3>
+                <p class="font-body-md text-on-surface-variant">Garantia de procedência ELITE COACH TECH com selo de qualidade Premium.</p>
+              </article>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           CTA FINAL / GARANTIA
+      ═══════════════════════════════════════════ -->
+      <section id="garantia" class="py-24 bg-surface-container-highest/20 border-y border-outline-variant/10" aria-labelledby="cta-headline">
+        <div class="max-w-3xl mx-auto px-margin-mobile text-center space-y-10">
+
+          <h2 id="cta-headline" class="font-display-lg text-display-lg-mobile md:text-display-lg text-white fade-up">
+            Pronto para elevar seu estilo de vida?
+          </h2>
+
+          <div id="cta" class="glass-card rounded-3xl p-10 space-y-6 fade-up">
+            <div class="flex flex-col items-center gap-2">
+              <span class="font-body-md text-on-surface-variant uppercase tracking-widest">Oferta Exclusiva de Lançamento</span>
+              <div class="flex items-center gap-4">
+                <span class="text-4xl font-bold text-primary">R$ 187,00</span>
+                <span class="text-xl text-on-surface-variant line-through">R$ 289,00</span>
+              </div>
+            </div>
+
+            <a
+              id="cta-main"
+              href="#"
+              class="btn-primary w-full block py-5 rounded-2xl font-headline-md text-xl hover:shadow-[0_0_30px_rgba(0,240,255,0.3)] transition-all uppercase tracking-widest text-center"
+            >
+              GARANTIR MEU ELITE WATCH X
+            </a>
+
+            <p class="font-label-caps text-label-caps text-on-surface-variant flex items-center justify-center gap-2">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">lock</span>
+              COMPRA 100% SEGURA &amp; ENTREGA GARANTIDA
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ═══════════════════════════════════════════
+         FOOTER
+    ═══════════════════════════════════════════ -->
+    <footer class="bg-surface-container-lowest w-full py-12 border-t border-outline-variant/10" role="contentinfo">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-gutter">
+
+        <div class="space-y-4 text-center md:text-left">
+          <span class="font-headline-md text-headline-md text-on-surface">ELITE COACH TECH</span>
+          <p class="font-label-caps text-label-caps text-on-surface-variant">
+            &copy; 2024 ELITE COACH TECH. TODOS OS DIREITOS RESERVADOS.
+          </p>
+        </div>
+
+        <nav aria-label="Links do rodapé">
+          <ul class="flex gap-6 flex-wrap justify-center list-none" role="list">
+            <li><a class="footer-link" href="#">Termos de Uso</a></li>
+            <li><a class="footer-link" href="#">Privacidade</a></li>
+            <li><a class="footer-link" href="#">Suporte</a></li>
+            <li><a class="footer-link" href="#">Rastreamento</a></li>
+          </ul>
+        </nav>
+
+      </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════════
+         STICKY MOBILE CTA
+    ═══════════════════════════════════════════ -->
+    <div
+      class="fixed bottom-0 left-0 w-full p-4 md:hidden z-50 bg-background/90 backdrop-blur-md border-t border-outline-variant/20"
+      role="complementary"
+      aria-label="Oferta rápida"
+    >
+      <a
+        id="cta-mobile"
+        href="#cta"
+        class="btn-primary w-full block py-4 rounded-xl font-headline-md text-[14px] uppercase tracking-widest shadow-lg text-center"
+      >
+        COMPRE AGORA - R$ 187,00
+      </a>
+    </div>
+
+    <!-- Scroll Animation Script -->
+    <script src="js/animations.js"></script>
+
+  </body>
+</html>
